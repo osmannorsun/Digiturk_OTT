@@ -1,0 +1,372 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|c:\\users\\dtoorsun\\source\\repos\\project-osman\\project-osman\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|solutionrelative:project-osman\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|c:\\users\\dtoorsun\\source\\repos\\project-osman\\project-osman\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|solutionrelative:project-osman\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|c:\\users\\dtoorsun\\source\\repos\\project-osman\\project-osman\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|solutionrelative:project-osman\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|c:\\users\\dtoorsun\\source\\repos\\project-osman\\project-osman\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|solutionrelative:project-osman\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|c:\\users\\dtoorsun\\source\\repos\\project-osman\\project-osman\\movies_db.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|solutionrelative:project-osman\\movies_db.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|c:\\users\\dtoorsun\\source\\repos\\project-osman\\project-osman\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|solutionrelative:project-osman\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|c:\\users\\dtoorsun\\source\\repos\\project-osman\\project-osman\\services\\movieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|solutionrelative:project-osman\\services\\movieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|c:\\users\\dtoorsun\\source\\repos\\project-osman\\project-osman\\services\\imovieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|solutionrelative:project-osman\\services\\imovieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|c:\\users\\dtoorsun\\source\\repos\\project-osman\\project-osman\\repositories\\movierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|solutionrelative:project-osman\\repositories\\movierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|c:\\users\\dtoorsun\\source\\repos\\project-osman\\project-osman\\repositories\\imovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|solutionrelative:project-osman\\repositories\\imovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|c:\\users\\dtoorsun\\source\\repos\\project-osman\\project-osman\\project-osman.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|solutionrelative:project-osman\\project-osman.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|c:\\users\\dtoorsun\\source\\repos\\project-osman\\project-osman\\repositories\\auth\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|solutionrelative:project-osman\\repositories\\auth\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|c:\\users\\dtoorsun\\source\\repos\\project-osman\\project-osman\\repositories\\auth\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|solutionrelative:project-osman\\repositories\\auth\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|c:\\users\\dtoorsun\\source\\repos\\project-osman\\project-osman\\dtos\\auth\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|solutionrelative:project-osman\\dtos\\auth\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|c:\\users\\dtoorsun\\source\\repos\\project-osman\\project-osman\\dtos\\auth\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|solutionrelative:project-osman\\dtos\\auth\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|c:\\users\\dtoorsun\\source\\repos\\project-osman\\project-osman\\services\\auth\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|solutionrelative:project-osman\\services\\auth\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|c:\\users\\dtoorsun\\source\\repos\\project-osman\\project-osman\\services\\auth\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|solutionrelative:project-osman\\services\\auth\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|c:\\users\\dtoorsun\\source\\repos\\project-osman\\project-osman\\dtos\\moviedetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|solutionrelative:project-osman\\dtos\\moviedetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|c:\\users\\dtoorsun\\source\\repos\\project-osman\\project-osman\\dtos\\pagedresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|solutionrelative:project-osman\\dtos\\pagedresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|c:\\users\\dtoorsun\\source\\repos\\project-osman\\project-osman\\dtos\\spokenlanguagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|solutionrelative:project-osman\\dtos\\spokenlanguagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|c:\\users\\dtoorsun\\source\\repos\\project-osman\\project-osman\\dtos\\productioncompanydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1AD5F9-4B45-42B1-824C-E25A52C62792}|Project-osman\\Project-osman.csproj|solutionrelative:project-osman\\dtos\\productioncompanydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MovieService.cs",
+              "DocumentMoniker": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Services\\MovieService.cs",
+              "RelativeDocumentMoniker": "Project-osman\\Services\\MovieService.cs",
+              "ToolTip": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Services\\MovieService.cs",
+              "RelativeToolTip": "Project-osman\\Services\\MovieService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T10:54:38.066Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Program.cs",
+              "RelativeDocumentMoniker": "Project-osman\\Program.cs",
+              "ToolTip": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Program.cs",
+              "RelativeToolTip": "Project-osman\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T11:22:53.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\appsettings.json",
+              "RelativeDocumentMoniker": "Project-osman\\appsettings.json",
+              "ToolTip": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\appsettings.json",
+              "RelativeToolTip": "Project-osman\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-27T11:07:43.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Project-osman\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Project-osman\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T11:12:43.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MoviesController.cs",
+              "DocumentMoniker": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Controllers\\MoviesController.cs",
+              "RelativeDocumentMoniker": "Project-osman\\Controllers\\MoviesController.cs",
+              "ToolTip": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Controllers\\MoviesController.cs",
+              "RelativeToolTip": "Project-osman\\Controllers\\MoviesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T05:44:45.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "movies_db.json",
+              "DocumentMoniker": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\movies_db.json",
+              "RelativeDocumentMoniker": "Project-osman\\movies_db.json",
+              "ToolTip": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\movies_db.json",
+              "RelativeToolTip": "Project-osman\\movies_db.json",
+              "ViewState": "AgIAAPcDAAAAAAAAAAAYwNQDAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-20T05:59:09.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Project-osman\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Project-osman\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-20T11:15:07.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IMovieService.cs",
+              "DocumentMoniker": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Services\\IMovieService.cs",
+              "RelativeDocumentMoniker": "Project-osman\\Services\\IMovieService.cs",
+              "ToolTip": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Services\\IMovieService.cs",
+              "RelativeToolTip": "Project-osman\\Services\\IMovieService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T10:49:59.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MovieRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Repositories\\MovieRepository.cs",
+              "RelativeDocumentMoniker": "Project-osman\\Repositories\\MovieRepository.cs",
+              "ToolTip": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Repositories\\MovieRepository.cs",
+              "RelativeToolTip": "Project-osman\\Repositories\\MovieRepository.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAqwBsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T06:48:45.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IMovieRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Repositories\\IMovieRepository.cs",
+              "RelativeDocumentMoniker": "Project-osman\\Repositories\\IMovieRepository.cs",
+              "ToolTip": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Repositories\\IMovieRepository.cs",
+              "RelativeToolTip": "Project-osman\\Repositories\\IMovieRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-28T06:32:11.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Repositories\\Auth\\AuthRepository.cs",
+              "RelativeDocumentMoniker": "Project-osman\\Repositories\\Auth\\AuthRepository.cs",
+              "ToolTip": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Repositories\\Auth\\AuthRepository.cs",
+              "RelativeToolTip": "Project-osman\\Repositories\\Auth\\AuthRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T11:10:53.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IAuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Repositories\\Auth\\IAuthRepository.cs",
+              "RelativeDocumentMoniker": "Project-osman\\Repositories\\Auth\\IAuthRepository.cs",
+              "ToolTip": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Repositories\\Auth\\IAuthRepository.cs",
+              "RelativeToolTip": "Project-osman\\Repositories\\Auth\\IAuthRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T11:10:38.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Project-osman.csproj",
+              "DocumentMoniker": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Project-osman.csproj",
+              "RelativeDocumentMoniker": "Project-osman\\Project-osman.csproj",
+              "ToolTip": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Project-osman.csproj",
+              "RelativeToolTip": "Project-osman\\Project-osman.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-17T11:16:59.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\DTOs\\Auth\\LoginResponseDto.cs",
+              "RelativeDocumentMoniker": "Project-osman\\DTOs\\Auth\\LoginResponseDto.cs",
+              "ToolTip": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\DTOs\\Auth\\LoginResponseDto.cs",
+              "RelativeToolTip": "Project-osman\\DTOs\\Auth\\LoginResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T11:09:49.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\DTOs\\Auth\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "Project-osman\\DTOs\\Auth\\LoginRequestDto.cs",
+              "ToolTip": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\DTOs\\Auth\\LoginRequestDto.cs",
+              "RelativeToolTip": "Project-osman\\DTOs\\Auth\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T11:09:11.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Services\\Auth\\AuthService.cs",
+              "RelativeDocumentMoniker": "Project-osman\\Services\\Auth\\AuthService.cs",
+              "ToolTip": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Services\\Auth\\AuthService.cs",
+              "RelativeToolTip": "Project-osman\\Services\\Auth\\AuthService.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwCcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T11:12:01.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Services\\Auth\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Project-osman\\Services\\Auth\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\Services\\Auth\\IAuthService.cs",
+              "RelativeToolTip": "Project-osman\\Services\\Auth\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T11:11:48.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MovieDetailsDto.cs",
+              "DocumentMoniker": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\DTOs\\MovieDetailsDto.cs",
+              "RelativeDocumentMoniker": "Project-osman\\DTOs\\MovieDetailsDto.cs",
+              "ToolTip": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\DTOs\\MovieDetailsDto.cs",
+              "RelativeToolTip": "Project-osman\\DTOs\\MovieDetailsDto.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAzwEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T06:25:52.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PagedResponse.cs",
+              "DocumentMoniker": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\DTOs\\PagedResponse.cs",
+              "RelativeDocumentMoniker": "Project-osman\\DTOs\\PagedResponse.cs",
+              "ToolTip": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\DTOs\\PagedResponse.cs",
+              "RelativeToolTip": "Project-osman\\DTOs\\PagedResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T06:32:00.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SpokenLanguageDto.cs",
+              "DocumentMoniker": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\DTOs\\SpokenLanguageDto.cs",
+              "RelativeDocumentMoniker": "Project-osman\\DTOs\\SpokenLanguageDto.cs",
+              "ToolTip": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\DTOs\\SpokenLanguageDto.cs",
+              "RelativeToolTip": "Project-osman\\DTOs\\SpokenLanguageDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T06:17:13.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProductionCompanyDto.cs",
+              "DocumentMoniker": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\DTOs\\ProductionCompanyDto.cs",
+              "RelativeDocumentMoniker": "Project-osman\\DTOs\\ProductionCompanyDto.cs",
+              "ToolTip": "C:\\Users\\DTOORSUN\\source\\repos\\Project-osman\\Project-osman\\DTOs\\ProductionCompanyDto.cs",
+              "RelativeToolTip": "Project-osman\\DTOs\\ProductionCompanyDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T06:25:45.915Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

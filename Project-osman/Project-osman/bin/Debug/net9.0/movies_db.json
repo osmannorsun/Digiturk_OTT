@@ -1,0 +1,1078 @@
+[
+    {
+        "movies": {
+            "results": [
+                {
+                    "adult": false,
+                    "backdrop_path": "/qeQJx07rK2xm8SD2sJxFKhE7gs0.jpg",
+                    "genre_ids": [
+                        878,
+                        28,
+                        12
+                    ],
+                    "id": 969681,
+                    "title": "Örümcek-Adam: Yepyeni Bir Gün",
+                    "original_language": "en",
+                    "original_title": "Spider-Man: Brand New Day",
+                    "overview": "Kendisini artık hatırlamayan bir dünyada tam zamanlı olarak Örümcek Adamlık yapmak ve eski arkadaşlarının hayatlarına onsuz devam ettiğini görmenin yarattığı baskı, Peter Parker'da kontrol edemeyeceği bir değişimi tetikler. Ancak bu dönüşüm; şehre ve sevdiklerine yönelik şoke edici yeni bir tehdidi, yani kimsenin göremediği güçlü bir düşmanı durdurabilecek tek şey de olabilir.",
+                    "popularity": 1065.0058,
+                    "poster_path": "/tO5dZo2VXo9BNZ9IR2X2HwJBWmm.jpg",
+                    "release_date": "2026-07-29",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 7.858,
+                    "vote_count": 1605
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/RMXG8myu1aGlNUsRjtxzmpdMK0.jpg",
+                    "genre_ids": [
+                        12,
+                        28,
+                        14
+                    ],
+                    "id": 1368337,
+                    "title": "Odyssey",
+                    "original_language": "en",
+                    "original_title": "The Odyssey",
+                    "overview": "Komedi qİthaka'nın efsanevi kralı Odysseus, Truva Savaşı'nın ardından evine dönmek üzere uzun ve tehlikeli bir yolculuğa çıkar. Yolculuğu boyunca tanrıların keyfi istekleriyle, mitolojik canavarlarla ve insanlığını kırılma noktasına kadar zorlayan çetin sınavlarla yüzleşmek zorunda kalır.",
+                    "popularity": 862.2605,
+                    "poster_path": "/edC4JzDHJUoQddhbHlBNSU3RHPR.jpg",
+                    "release_date": "2026-07-15",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 8.0,
+                    "vote_count": 2668
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/14QbnygCuTO0vl7CAFmPf1fgZfV.jpg",
+                    "genre_ids": [
+                        28,
+                        12,
+                        878
+                    ],
+                    "id": 634649,
+                    "title": "Örümcek-Adam: Eve Dönüş Yok",
+                    "original_language": "en",
+                    "original_title": "Spider-Man: No Way Home",
+                    "overview": "Kimliği deşifre olan Peter Parker'ın sivil hayatı ile süper kahramanlık sorumlulukları arasındaki çizgi tamamen belirsizleşir. İçinde bulunduğu karmaşayı çözmek için Doctor Strange'den yardım isteyen Peter, durumun kontrolden çıkmasıyla çok daha büyük bir tehlikenin ortasında kalır ve Örümcek Adam olmanın gerçek bedeliyle yüzleşmek zorunda kalır.",
+                    "popularity": 634.4715,
+                    "poster_path": "/owp86mH42Un19egdeeZPImufBxN.jpg",
+                    "release_date": "2021-12-15",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 7.938,
+                    "vote_count": 22629
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/2mPmccLg8QCD4ZF6v8kSsUijPPW.jpg",
+                    "genre_ids": [
+                        27,
+                        878,
+                        53
+                    ],
+                    "id": 1284041,
+                    "title": "Son Ev",
+                    "original_language": "en",
+                    "original_title": "The Last House",
+                    "overview": "Evlerinde gizemli bir şekilde mahsur kalan bir ailenin fertleri, azalan kaynaklara ve onları tutsak eden uğursuz güce karşı hayatta kalmak için beraber çaba harcamak zorundadır.",
+                    "popularity": 388.6318,
+                    "poster_path": "/asnbB11BomfAwip40zWOwnS319h.jpg",
+                    "release_date": "2026-08-06",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 6.863,
+                    "vote_count": 511
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg",
+                    "genre_ids": [
+                        12,
+                        16,
+                        35,
+                        10751,
+                        14
+                    ],
+                    "id": 1315772,
+                    "title": "Minyonlar ve Canavarlar",
+                    "original_language": "en",
+                    "original_title": "Minions & Monsters",
+                    "overview": "Bu film, minyonların Hollywood'u nasıl fethettiği, film yıldızı olup her şeylerini kaybettikleri, dünyaya canavar saldıktan sonra yarattıkları kaostan dünyayı kurtarmak için nasıl bir araya geldiklerinin çılgın, saçma ve tamamen gerçek hikayesidir.",
+                    "popularity": 344.0984,
+                    "poster_path": "/hNXw1I4GmLCbSdbnduoR7SVY8Jv.jpg",
+                    "release_date": "2026-06-24",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 7.224,
+                    "vote_count": 473
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/cOKATn8lOcvVnOqqV5oYWaI9z2Z.jpg",
+                    "genre_ids": [
+                        28,
+                        27,
+                        878
+                    ],
+                    "id": 1375646,
+                    "title": "Koloni",
+                    "original_language": "ko",
+                    "original_title": "군체",
+                    "overview": "Biyoteknoloji profesörü Se-jeong, bir biyoteknoloji konferansına katılır; ancak hızla mutasyona uğrayan bir virüsün ortaya çıkmasıyla etkinlik kısa sürede felakete dönüşür. Salgın yayılıp enfekte olanlar dönüşmeye başlarken, yetkililer tüm tesisi karantinaya alır ve hayatta kalanlar giderek büyüyen tehditle içeride mahsur kalır.",
+                    "popularity": 299.3411,
+                    "poster_path": "/thK6glS5pklrlijsgSN6Hw9GLQK.jpg",
+                    "release_date": "2026-05-21",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 8.149,
+                    "vote_count": 471
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/8sSKdEmlmqF4kJUd28SqthXC4yZ.jpg",
+                    "genre_ids": [
+                        16,
+                        10751,
+                        35,
+                        12
+                    ],
+                    "id": 1084244,
+                    "title": "Oyuncak Hikayesi 5",
+                    "original_language": "en",
+                    "original_title": "Toy Story 5",
+                    "overview": "Bonnie'nin hediye olarak aldığı bir Lilypad tablete takıntılı hale gelmesiyle birlikte, Buzz, Woody, Jessie ve diğer oyuncaklar için işler iyice karmaşıklaşır; zira artık oyun saatini tehdit eden yepyeni bir tehlikeyle mücadele etmek zorundadırlar.",
+                    "popularity": 276.347,
+                    "poster_path": "/4LHyUPK4obqICeCt4rjhpQDOhJt.jpg",
+                    "release_date": "2026-06-17",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 7.418,
+                    "vote_count": 813
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/54KIfdTEzOliHDKx0OkzYGqAICx.jpg",
+                    "genre_ids": [
+                        28,
+                        12,
+                        878
+                    ],
+                    "id": 1081003,
+                    "title": "Supergirl",
+                    "original_language": "en",
+                    "original_title": "Supergirl",
+                    "overview": "Beklenmedik ve acımasız bir düşman ona çok yaklaştığında, Kara Zor-El yani Supergirl, isteksizce beklenmedik bir yoldaşla güçlerini birleştirir ve intikamla adalet için destansı bir yıldızlararası yolculuğa çıkar.",
+                    "popularity": 248.9535,
+                    "poster_path": "/qXrV3K4aCENHlp7zbrDnGqci7wj.jpg",
+                    "release_date": "2026-06-24",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 6.8,
+                    "vote_count": 1797
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/o0jkkpcN81QqSl8DMLScBCXyUH9.jpg",
+                    "genre_ids": [
+                        27
+                    ],
+                    "id": 1212763,
+                    "title": "Kötü Ruh: Cehennem Ateşi",
+                    "original_language": "en",
+                    "original_title": "Evil Dead Burn",
+                    "overview": "Kocasını kaybetmesinin ardından teselli arayan genç bir kadın, eşinin ailesiyle birlikte onların şehirden izole, ıssız evine sığınır. Ancak bu sığınak, karanlık güçlerin devreye girmesiyle kısa sürede kanlı bir kapana dönüşür. Aile üyeleri birer birer dehşet verici Deadite'lara dönüşüp bu buluşmayı bir cehennem toplantısına çevirirken; genç kadın, yaşarken edilen yeminlerin ölümden sonra bile nefes almaya devam ettiğini en kanlı şekilde öğrenecektir.",
+                    "popularity": 271.5888,
+                    "poster_path": "/iViNADqAm9NNfVeOsPUmF44ND35.jpg",
+                    "release_date": "2026-07-07",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 7.91,
+                    "vote_count": 992
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/rZfmzpixLKLR3Hg2u0WgC7XLFl8.jpg",
+                    "genre_ids": [
+                        27,
+                        53
+                    ],
+                    "id": 1339713,
+                    "title": "Saplantı",
+                    "original_language": "en",
+                    "original_title": "Obsession",
+                    "overview": "​Hoşlandığı kızın kalbini kazanmak için gizemli \"Tek Dilek Söğüdü\"nü (One Wish Willow) kıran umutsuz bir romantik, tam da dilediği şeye kavuşur; ancak çok geçmeden bazı arzuların karanlık ve tekinsiz bir bedeli olduğunu keşfeder.",
+                    "popularity": 293.7814,
+                    "poster_path": "/nriiXc6VbD6qWBj7INOElJbX8mp.jpg",
+                    "release_date": "2026-05-13",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 8.229,
+                    "vote_count": 4599
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/lh3BDkmWJh998n4fQcHYcVi7dpm.jpg",
+                    "genre_ids": [
+                        12,
+                        18,
+                        28
+                    ],
+                    "id": 1284465,
+                    "title": "Robin Hood'un Ölümü",
+                    "original_language": "en",
+                    "original_title": "The Death of Robin Hood",
+                    "overview": "Suç ve cinayetlerle dolu bir hayatın ardından geçmişiyle yüzleşen Robin Hood, sonuncusu olacağını düşündüğü bir savaşın ardından ağır şekilde yaralanır. Gizemli bir kadının ellerinde, kendisine kurtuluş için yeni bir şans sunulur.",
+                    "popularity": 261.4544,
+                    "poster_path": "/arDhnrSib3xRUHw0rIqgt8qHNeC.jpg",
+                    "release_date": "2026-06-18",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 6.296,
+                    "vote_count": 203
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/flxau5Iu7bChQHsESqvGZ3FQRaI.jpg",
+                    "genre_ids": [
+                        878,
+                        53
+                    ],
+                    "id": 1275779,
+                    "title": "İfşa Günü",
+                    "original_language": "en",
+                    "original_title": "Disclosure Day",
+                    "overview": "Uzaylı varlığına dair gizli verileri ifşa eden bir siber güvenlik uzmanı, dev bir şirketin hedefi haline gelerek kaçmak zorunda kalır. Garip fenomenlerle karşılaşan bir meteorologla güçlerini birleştiren ikili, insanlığın kavrayışının ötesindeki bu gerçeği kanıtlamak için tehlikeli bir mücadeleye girişir.",
+                    "popularity": 227.7825,
+                    "poster_path": "/1nzGfDErOkwsWfArtnVRaEVrkKa.jpg",
+                    "release_date": "2026-06-10",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 7.456,
+                    "vote_count": 2706
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg",
+                    "genre_ids": [
+                        10751,
+                        14,
+                        35,
+                        12
+                    ],
+                    "id": 1108427,
+                    "title": "Moana",
+                    "original_language": "en",
+                    "original_title": "Moana",
+                    "overview": "Genç Moana, Okyanus'un çağrısına kulak verir ve halkına refahı geri getirmek için çıktığı unutulmaz bir yolculukta, kötü şöhretli yarı tanrı Maui ile birlikte ilk kez adası Motunui'nin resifinin ötesine açılır.",
+                    "popularity": 216.2841,
+                    "poster_path": "/AddecwRjKUqiRaztmZwxgCz6eHr.jpg",
+                    "release_date": "2026-07-08",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 6.0,
+                    "vote_count": 193
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
+                    "genre_ids": [
+                        28,
+                        12,
+                        878
+                    ],
+                    "id": 315635,
+                    "title": "Örümcek-Adam: Eve Dönüş",
+                    "original_language": "en",
+                    "original_title": "Spider-Man: Homecoming",
+                    "overview": "Kaptan Amerika: Kahramanların Savaşı olaylarının ardından Peter Parker, akıl hocası Tony Stark'ın yardımıyla New York'un Queens semtindeki sıradan bir lise öğrencisi olarak sürdürdüğü yaşamı ile diğer benliği Örümcek Adam olarak suçla mücadele etmek arasında denge kurmaya çalışırken, Akbaba (Vulture) adında yeni bir tehdit ortaya çıkar.",
+                    "popularity": 210.6267,
+                    "poster_path": "/7KQ8dSUHk1yDpiBfOQ4hqMLAqrX.jpg",
+                    "release_date": "2017-07-05",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 7.332,
+                    "vote_count": 23598
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/c4TkvRGVrghFY2qFKJ0SUwqtAiW.jpg",
+                    "genre_ids": [],
+                    "id": 1599191,
+                    "title": "仙逆剧场版 弑仙之战",
+                    "original_language": "zh",
+                    "original_title": "仙逆剧场版 弑仙之战",
+                    "overview": "",
+                    "popularity": 181.4512,
+                    "poster_path": "/m1dXI1997D7lj6Sh0Z2DI26o2nI.jpg",
+                    "release_date": "",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 0.0,
+                    "vote_count": 0
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/se8LfmZYFiNerF6U7zMUKePV0vE.jpg",
+                    "genre_ids": [
+                        27,
+                        53
+                    ],
+                    "id": 1481343,
+                    "title": "Şeytanın Ağzı",
+                    "original_language": "en",
+                    "original_title": "The Devil's Mouth",
+                    "overview": "Beş arkadaş, gerçek hayata atılmadan önce son bir macera yaşamak için Tayland'daki Şeytanın Ağzı mağara sistemini keşfe çıkar. Ama çok geçmeden su altında hızlı, sessiz ve ölümcül bir şeyin peşlerinde olduğunu fark ederler. Boğucu karanlıkta güven yok olur, panik artar ve her yanlış adım hayatta kalma mücadelesine dönüşür.",
+                    "popularity": 166.6931,
+                    "poster_path": "/5YCvr05L7DavEUSp527uqwLEaMn.jpg",
+                    "release_date": "2026-07-29",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 6.549,
+                    "vote_count": 582
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/7t6f6VxA2ZXbbZSVctgt7bZG2DI.jpg",
+                    "genre_ids": [
+                        27,
+                        878,
+                        53
+                    ],
+                    "id": 1307118,
+                    "title": "Soulm8te",
+                    "original_language": "en",
+                    "original_title": "Soulm8te",
+                    "overview": "Acımasız bir teknoloji devinin şirketini satın almasının ardından, kederli bir mühendis şirketin yeni yapay zeka yoldaşını test etmekle görevlendirilir. Ancak onu gerçekten bilinçli bir ruh eşi olacak şekilde programlamaya çalıştığında, yapay zekanın kendi ihtiyaçları ortaya çıkar ve ince hesaplanmış, amansız bir kaos dalgasını serbest bırakır.",
+                    "popularity": 170.9551,
+                    "poster_path": "/bNErActDctl6cdUGw9pnjSCmyhQ.jpg",
+                    "release_date": "2026-07-31",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 6.457,
+                    "vote_count": 93
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/dqmMWNWfLnExDRpMtIMqI97GQFR.jpg",
+                    "genre_ids": [
+                        27,
+                        9648,
+                        878
+                    ],
+                    "id": 1083381,
+                    "title": "Backrooms",
+                    "original_language": "en",
+                    "original_title": "Backrooms",
+                    "overview": "Bir terapist, hastası gerçekliğin ötesindeki bir boyutta kaybolduktan sonra, onu kurtarmak için bilinmeyene doğru bir yolculuğa çıkmak zorunda kalır.",
+                    "popularity": 162.347,
+                    "poster_path": "/pR7HAA2STN78NN7egkrp9DsKI7c.jpg",
+                    "release_date": "2026-05-27",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 7.105,
+                    "vote_count": 2708
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/zQ8AxTPiCiS5nnwXpwTBPBHSaa5.jpg",
+                    "genre_ids": [
+                        28,
+                        878
+                    ],
+                    "id": 557,
+                    "title": "Örümcek Adam",
+                    "original_language": "en",
+                    "original_title": "Spider-Man",
+                    "overview": "Sıradan bir lise öğrencisi olan Peter Parker'ın hayatı bir gün bir örümcek tarafından ısırılmasıyla tamamen değişir. Çünkü bu örümcek sıradan bir örümcek değildir, genetik olarak özelikle geliştirilmiş, bilimsel amaçlarla kullanılan bir denektir. Öte yandan olan olmuştur ve Parker'da tuhaf değişiklikler başgöstermektedir.",
+                    "popularity": 161.4304,
+                    "poster_path": "/5FyIHcUTLFNSk4D5rfsGRTkSwie.jpg",
+                    "release_date": "2002-05-01",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 7.3,
+                    "vote_count": 21100
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/xWBiXclrRmTggQHMRsIn84YHavs.jpg",
+                    "genre_ids": [
+                        35
+                    ],
+                    "id": 1273221,
+                    "title": "Korkunç Bir Film",
+                    "original_language": "en",
+                    "original_title": "Scary Movie",
+                    "overview": "Maskeli bir saldırganla ilk karşılaşmalarının üzerinden yirmi altı yıl geçtikten sonra orijinal grubun hayatta kalan üyeleri Shorty Meeks, Ray Wilkins, Cindy Campbell ve Brenda Meeks hayatlarını bir kez daha tehlikede bulurlar. Ghostface olarak da bilinen katil, geçmişteki olayların kaldığı yerden devam ederek görünüşe göre onları bir kez daha hedef almaktadır.",
+                    "popularity": 161.8298,
+                    "poster_path": "/9mia27aPqVkvPtFbHZphG0tXpXY.jpg",
+                    "release_date": "2026-06-03",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 6.466,
+                    "vote_count": 1586
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/rOIaKlAX0SeNC25dFbM0y1mFsH6.jpg",
+                    "genre_ids": [
+                        12,
+                        14,
+                        28
+                    ],
+                    "id": 1698863,
+                    "title": "The Odyssey",
+                    "original_language": "en",
+                    "original_title": "The Odyssey",
+                    "overview": "",
+                    "popularity": 165.1631,
+                    "poster_path": "/xBHCRB7zLIW41w8QskfwJhm32YF.jpg",
+                    "release_date": "2026-07-03",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 6.469,
+                    "vote_count": 16
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/yQIdU11DYQQp0neGtGtGxbGfRer.jpg",
+                    "genre_ids": [
+                        28,
+                        14,
+                        878
+                    ],
+                    "id": 454639,
+                    "title": "Kâinatın Hâkimleri",
+                    "original_language": "en",
+                    "original_title": "Masters of the Universe",
+                    "overview": "Dünya’da sıradan bir hayat süren genç bir adam, kökenine dair büyük bir gerçeği öğrenir: Başka bir gezegenin varisi olduğunu keşfeder. Bu keşif, onu geçmişiyle yüzleşmeye ve kaderini kabullenmeye zorlar. Gücünü simgeleyen sihirli kılıcı bulmasıyla birlikte, ait olduğu gezegen olan Eternia’ya dönmek zorunda kalır. Burada hem kendi kimliğini yeniden tanımlar hem de gezegenini tehdit eden karanlık güçlere karşı mücadele eder.",
+                    "popularity": 151.5189,
+                    "poster_path": "/sj8fmgVdfjldKMTCDFdVaRKvdgF.jpg",
+                    "release_date": "2026-06-03",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 7.196,
+                    "vote_count": 1755
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
+                    "genre_ids": [
+                        16,
+                        28,
+                        12,
+                        14
+                    ],
+                    "id": 980431,
+                    "title": "Avatar Aang: Son Havabükücü",
+                    "original_language": "en",
+                    "original_title": "Avatar Aang: The Last Airbender",
+                    "overview": "Dünyanın son Hava Bükücüsü Avatar Aang, kültürünü yok olmaktan kurtarabilecek kadim bir gücün varlığını öğrenir. Arkadaşlarının yardımıyla, bu güç yanlış ellere geçip, her şeylerini feda ederek elde ettikleri barışı tehlikeye atmadan önce onu bulmak için dünya çapında bir maceraya atılır.",
+                    "popularity": 150.8228,
+                    "poster_path": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
+                    "release_date": "2026-07-24",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 9.273,
+                    "vote_count": 821
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
+                    "genre_ids": [
+                        878,
+                        12
+                    ],
+                    "id": 687163,
+                    "title": "Kurtuluş Projesi",
+                    "original_language": "en",
+                    "original_title": "Project Hail Mary",
+                    "overview": "Fen bilgisi öğretmeni Ryland Grace, evinden ışık yılları uzakta bir uzay gemisinde uyanır, kim olduğuna ya da oraya nasıl geldiğine dair hiçbir şey hatırlamaz. Hafızası yavaş yavaş yerine gelirken görevini de çözmeye başlar: Güneşin sönmesine neden olan gizemli maddenin sırrını çözmek. Dünyadaki her şeyi yok olmaktan kurtarmak için tüm bilimsel bilgisine ve sıra dışı fikirlerine başvurmak zorundadır. Ancak beklenmedik bir dostluk, bu görevi tek başına yapmak zorunda kalmayacağı anlamına gelecektir.",
+                    "popularity": 144.5472,
+                    "poster_path": "/suFNqtGOi0BsBI3uJPKkDXCwgVI.jpg",
+                    "release_date": "2026-03-15",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 8.657,
+                    "vote_count": 6977
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/7y8zWGEjs7tresw4Hzkkf4TdkcL.jpg",
+                    "genre_ids": [
+                        27,
+                        10749
+                    ],
+                    "id": 1564614,
+                    "title": "Leviticus",
+                    "original_language": "en",
+                    "original_title": "Leviticus",
+                    "overview": "İki ergen, en çok arzuladıkları kişi olan birbirlerinin şeklini alan şiddet dolu bir varlıktan kaçmak zorundadır.",
+                    "popularity": 135.9428,
+                    "poster_path": "/gnAsZvBygplNpp8PtjoTEYv3VPB.jpg",
+                    "release_date": "2026-06-17",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 6.717,
+                    "vote_count": 281
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+                    "genre_ids": [
+                        16,
+                        28,
+                        14
+                    ],
+                    "id": 1311031,
+                    "title": "Demon Slayer: Sonsuzluk Kalesi",
+                    "original_language": "ja",
+                    "original_title": "劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来",
+                    "overview": "İblis Avcıları Birliği üyeleri ve Hashira'lar, iblislere karşı yaklaşan savaşa hazırlık amacıyla Hashira Eğitimi adı verilen ortak bir güçlendirme programındayken Muzan Kibutsuji, aniden Ubuyashiki Malikanesi'nde belirir. Birlik liderinin tehlikede olması üzerine Tanjiro ve Hashira'lar karargâha koşar ancak Muzan Kibutsuji tarafından gizemli bir boşluğun derinliklerine sürüklenirler. Tanjiro ve İblis Avcıları Birliği'nin düştüğü bu yer, iblislerin sığınağı olan Sonsuzluk Kalesi'dir. Böylece İblis Avcısı Birliği ile iblisler arasındaki nihai savaşın fitili ateşlenmiş olur.",
+                    "popularity": 133.4124,
+                    "poster_path": "/eIM28fkVIhPKkjOjfS01UAZXPM8.jpg",
+                    "release_date": "2025-07-18",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 8.697,
+                    "vote_count": 1796
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/1ebY06Gc1eUZcCoO7IoD4tWCFxm.jpg",
+                    "genre_ids": [
+                        28,
+                        10752
+                    ],
+                    "id": 1594914,
+                    "title": "Lucky Strike",
+                    "original_language": "en",
+                    "original_title": "Lucky Strike",
+                    "overview": "",
+                    "popularity": 131.5874,
+                    "poster_path": "/kzRAd7mj39ZY3FGNrDdZjqx56tn.jpg",
+                    "release_date": "2026-06-26",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 7.5,
+                    "vote_count": 24
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/vamhMTvh9m9zFHDoR0v1nRtf6T4.jpg",
+                    "genre_ids": [
+                        28,
+                        12,
+                        878
+                    ],
+                    "id": 429617,
+                    "title": "Örümcek-Adam: Evden Uzakta",
+                    "original_language": "en",
+                    "original_title": "Spider-Man: Far From Home",
+                    "overview": "Avengers: Endgame'deki olayların ardından Peter Parker (Tom Holland), Spider-Man: Far From Home'da geri döner. Dost canlısı mahallemiz Süper Kahraman, en iyi arkadaşları Ned, MJ ve çetenin geri kalanına bir Avrupa tatilinde katılmaya karar verir. Bununla birlikte, Peter'ın süper kahramanları birkaç haftalığına geride bırakma planı, isteksizce Nick Fury'ye (Samuel L. Jackson) birkaç temel yaratık saldırısının gizemini ortaya çıkarmasına yardım etmeyi kabul ettiğinde hızla rafa kaldırılır. Örümcek Adam ve Mysterio (Jake Gyllenhaal), kıtada ortaya çıkan tahribatla savaşmak için güçlerini birleştirir, ancak her şey göründüğü gibi değildir.",
+                    "popularity": 114.0319,
+                    "poster_path": "/4tRdNexuqCCVAlHdVyegWdDNZs2.jpg",
+                    "release_date": "2019-06-28",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 7.4,
+                    "vote_count": 17354
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/dk68ykaNd3HdrDJyPJqEGsgvag7.jpg",
+                    "genre_ids": [
+                        28,
+                        53,
+                        80
+                    ],
+                    "id": 1630409,
+                    "title": "Alacaklı",
+                    "original_language": "th",
+                    "original_title": "คนเดือดทวงแค้น",
+                    "overview": "Ölümcül bir hastalıkla yüzleşen ve geçmişinin karanlık izlerinden kaçamayan eski bir borç tahsildarı, acımasız bir suç çetesinin hedefindeki masumları korumak için bir kez daha yeraltı dünyasına adım atar.",
+                    "popularity": 112.7471,
+                    "poster_path": "/2h4ikWt6TddvIAhMdS3WGVXhaRf.jpg",
+                    "release_date": "2026-07-20",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 7.895,
+                    "vote_count": 86
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/wPSOPYy2fV62GjeXpVdKyweZGZu.jpg",
+                    "genre_ids": [
+                        53
+                    ],
+                    "id": 1727780,
+                    "title": "Borderline",
+                    "original_language": "en",
+                    "original_title": "Borderline",
+                    "overview": "",
+                    "popularity": 110.8646,
+                    "poster_path": "/sAA2mjpYJFAKydtzG4P4aHC4mZk.jpg",
+                    "release_date": "2026-07-17",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 5.885,
+                    "vote_count": 13
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/yhGCxn4pYIQhK52g6JjM4bL9fVX.jpg",
+                    "genre_ids": [
+                        35,
+                        18
+                    ],
+                    "id": 82976,
+                    "title": "Les Novices",
+                    "original_language": "fr",
+                    "original_title": "Les Novices",
+                    "overview": "",
+                    "popularity": 106.3945,
+                    "poster_path": "/4Ppq2oJPnEqSeyliPG9QbCHUL0q.jpg",
+                    "release_date": "1970-04-01",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 4.8,
+                    "vote_count": 13
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/Af907x5h9W1wVis8XrSd7ynTWuy.jpg",
+                    "genre_ids": [
+                        35,
+                        18
+                    ],
+                    "id": 1314481,
+                    "title": "Şeytan Marka Giyer 2",
+                    "original_language": "en",
+                    "original_title": "The Devil Wears Prada 2",
+                    "overview": "Moda dünyasının efsanevi hikâyesi kaldığı yerden devam ediyor. Miranda Priestly, dergi yayıncılığının gerilemesiyle kariyerinde yeni bir dönemece girerken karşısında artık güçlü bir rakip vardır: Eski asistanı Emily Charlton. Lüks bir moda grubunun yüksek profilli yöneticisi olan Emily, reklam bütçeleriyle Miranda'nın dergisine hayat verecek güce sahiptir. İki kadın arasındaki bu mücadele, moda endüstrisinin değişen yüzünü ve güç savaşlarını gözler önüne serer.",
+                    "popularity": 105.2902,
+                    "poster_path": "/hPlQcLyL7J58mPzY8tRmS2wmfbN.jpg",
+                    "release_date": "2026-04-29",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 7.087,
+                    "vote_count": 2031
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/oV472EbPedkc5QzqolGc7sCgCnn.jpg",
+                    "genre_ids": [
+                        27,
+                        28,
+                        53
+                    ],
+                    "id": 1110034,
+                    "title": "Kraken",
+                    "original_language": "no",
+                    "original_title": "Kraken",
+                    "overview": "",
+                    "popularity": 101.6843,
+                    "poster_path": "/uUCVGVWnBgIf6NV3AqHpJcCBC8T.jpg",
+                    "release_date": "2026-02-06",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 6.325,
+                    "vote_count": 266
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/HVcza6tJtWFrLriuh3Ano4Vt46.jpg",
+                    "genre_ids": [
+                        28,
+                        12,
+                        878
+                    ],
+                    "id": 1930,
+                    "title": "İnanılmaz Örümcek-Adam",
+                    "original_language": "en",
+                    "original_title": "The Amazing Spider-Man",
+                    "overview": "Süper kahraman serisinin yeniden çekilen bu filminde, lise öğrencisi Peter Parker, baş düşmanı Kertenkele'yle karşılaşırken yeni güçlerini ustaca kullanmayı öğrenir.",
+                    "popularity": 100.3672,
+                    "poster_path": "/YoNuu4xeGIBTLAPse6RdWgV51t.jpg",
+                    "release_date": "2012-06-23",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 6.749,
+                    "vote_count": 18858
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/90Vx3KpCXR2D9iVdxJpkjeYBq9P.jpg",
+                    "genre_ids": [
+                        27
+                    ],
+                    "id": 1510795,
+                    "title": "Shake, Rattle & Roll: Evil Origins",
+                    "original_language": "tl",
+                    "original_title": "Shake, Rattle & Roll: Evil Origins",
+                    "overview": "Geçmişteki manastırın perili salonlarından, günümüzdeki Cadılar Bayramı'ndaki kanlı bir katliama ve gelecekteki korkunç bir kıyamete kadar; on yedinci bölüm, her döngüde üç korku öyküsünü bir araya getiriyor.",
+                    "popularity": 99.9609,
+                    "poster_path": "/3OdniYj4P7XbGb8qe2e16JK0hwO.jpg",
+                    "release_date": "2026-06-05",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 4.0,
+                    "vote_count": 5
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
+                    "genre_ids": [
+                        35,
+                        18,
+                        10749
+                    ],
+                    "id": 950028,
+                    "title": "Davet",
+                    "original_language": "en",
+                    "original_title": "The Invite",
+                    "overview": "Olivia Wilde ve Seth Rogen'ın canlandırdığı ev sahibi çift, Edward Norton ve Penelope Cruz tarafından canlandırılan yeni bir çifti akşam yemeğine davet eder. Başlangıçta nazik ve sıradan bir sosyal etkileşim gibi görünen gece, misafir çiftin ilişkilerine dair yaptıkları sıra dışı açıklamalar ve sundukları \"davet\" ile yön değiştirir. Ev sahiplerinin kendi ilişkilerindeki çatlaklar, misafirlerin kışkırtıcı tavırları ve kuralları belirsiz oyunlarıyla derinleşirken; karakterler arasındaki gerilim, fiziksel ve psikolojik sınırların sorgulandığı bir noktaya evrilir.",
+                    "popularity": 99.1462,
+                    "poster_path": "/zs9BCL44LFPaQwWIvsIokP6r3mG.jpg",
+                    "release_date": "2026-06-25",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 7.5,
+                    "vote_count": 168
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
+                    "genre_ids": [
+                        10402,
+                        18
+                    ],
+                    "id": 936075,
+                    "title": "Michael",
+                    "original_language": "en",
+                    "original_title": "Michael",
+                    "overview": "Michael Jackson'a gerçek hayattaki yeğeni Jaafar Jackson'ın hayat verdiği filmde, onu tüm zamanların en büyük şovmeni haline getiren en ikonik performansları da dahil olmak üzere Michael'ın hayatının tüm yönleri gözler önüne seriliyor.",
+                    "popularity": 97.5208,
+                    "poster_path": "/Awq135QNhuvZ99VyNZgSlnKxFW2.jpg",
+                    "release_date": "2026-04-22",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 8.684,
+                    "vote_count": 3978
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/uOQtyMV2G9yJvc0s14zmLoRC5H9.jpg",
+                    "genre_ids": [
+                        878,
+                        28,
+                        14
+                    ],
+                    "id": 1698856,
+                    "title": "Master of the Universe",
+                    "original_language": "en",
+                    "original_title": "Master of the Universe",
+                    "overview": "",
+                    "popularity": 96.4046,
+                    "poster_path": "/a77OcLmarwiBJakOPPC36m58t4L.jpg",
+                    "release_date": "2026-05-22",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 4.831,
+                    "vote_count": 59
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/1x9e0qWonw634NhIsRdvnneeqvN.jpg",
+                    "genre_ids": [
+                        10749
+                    ],
+                    "id": 1523145,
+                    "title": "Kalbin Kırılacak",
+                    "original_language": "ru",
+                    "original_title": "Твоё сердце будет разбито",
+                    "overview": "Lise öğrencisi Polina, yeni okulunda maruz kaldığı zorbalıktan kurtulur ve baş zorbası Bars ile bir anlaşma yapar: Bars, onun erkek arkadaşıymış gibi davranıp onu korumak zorundadır; Polina ise onun söylediği her şeyi yapmak zorundadır. Bu oyun sırasında çift arasında gerçek duygular gelişir, ancak Polina’nın ailesi ve sınıf arkadaşları, bu iki sevgiliyi ayırmak için çeşitli nedenlere sahiptir.",
+                    "popularity": 94.9667,
+                    "poster_path": "/iGpMm603GUKH2SiXB2S5m4sZ17t.jpg",
+                    "release_date": "2026-03-26",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 7.1,
+                    "vote_count": 120
+                },
+                {
+                    "adult": false,
+                    "backdrop_path": "/mwqxKmbW6ssqa5CKHrgocqbkL0C.jpg",
+                    "genre_ids": [
+                        37,
+                        28,
+                        18
+                    ],
+                    "id": 1404304,
+                    "title": "The Isolate Thief",
+                    "original_language": "en",
+                    "original_title": "The Isolate Thief",
+                    "overview": "",
+                    "popularity": 92.5228,
+                    "poster_path": "/gmmCh2BvTKp0YGT2FYG0eOQJELi.jpg",
+                    "release_date": "2026-07-10",
+                    "softcore": false,
+                    "video": false,
+                    "vote_average": 7.4,
+                    "vote_count": 15
+                }
+            ],
+            "total_results": 40
+        }
+    },
+    {
+        "movie_details": [
+            {
+                "adult": false,
+                "backdrop_path": "/qeQJx07rK2xm8SD2sJxFKhE7gs0.jpg",
+                "belongs_to_collection": {
+                    "id": 531241,
+                    "name": "Örümcek Adam (Yenilmezler) [Seri]",
+                    "poster_path": "/yeba3Y820OjApZO9aJevDsNeMEd.jpg",
+                    "backdrop_path": "/qG9rYMeEGyxioMZcnHrI9OwHvP5.jpg"
+                },
+                "budget": 225000000,
+                "genres": [
+                    {
+                        "id": 878,
+                        "name": "Bilim-Kurgu"
+                    },
+                    {
+                        "id": 28,
+                        "name": "Aksiyon"
+                    },
+                    {
+                        "id": 12,
+                        "name": "Macera"
+                    }
+                ],
+                "homepage": "",
+                "id": 969681,
+                "imdb_id": "tt22084616",
+                "origin_country": [
+                    "US"
+                ],
+                "original_language": "en",
+                "original_title": "Spider-Man: Brand New Day",
+                "overview": "Kendisini artık hatırlamayan bir dünyada tam zamanlı olarak Örümcek Adamlık yapmak ve eski arkadaşlarının hayatlarına onsuz devam ettiğini görmenin yarattığı baskı, Peter Parker'da kontrol edemeyeceği bir değişimi tetikler. Ancak bu dönüşüm; şehre ve sevdiklerine yönelik şoke edici yeni bir tehdidi, yani kimsenin göremediği güçlü bir düşmanı durdurabilecek tek şey de olabilir.",
+                "popularity": 1065.0058,
+                "poster_path": "/tO5dZo2VXo9BNZ9IR2X2HwJBWmm.jpg",
+                "production_companies": [
+                    {
+                        "id": 420,
+                        "logo_path": "/hUzeosd33nzE5MCNsZxCGEKTXaQ.png",
+                        "name": "Marvel Studios",
+                        "origin_country": "US"
+                    },
+                    {
+                        "id": 5,
+                        "logo_path": "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
+                        "name": "Columbia Pictures",
+                        "origin_country": "US"
+                    },
+                    {
+                        "id": 84041,
+                        "logo_path": "/nw4kyc29QRpNtFbdsBHkRSFavvt.png",
+                        "name": "Pascal Pictures",
+                        "origin_country": "US"
+                    },
+                    {
+                        "id": 22213,
+                        "logo_path": "/qx9K6bFWJupwde0xQDwOvXkOaL8.png",
+                        "name": "TSG Entertainment",
+                        "origin_country": "US"
+                    }
+                ],
+                "production_countries": [
+                    {
+                        "iso_3166_1": "US",
+                        "name": "United States of America"
+                    }
+                ],
+                "release_date": "2026-07-29",
+                "revenue": 1708767811,
+                "runtime": 145,
+                "softcore": false,
+                "spoken_languages": [
+                    {
+                        "english_name": "English",
+                        "iso_639_1": "en",
+                        "name": "English"
+                    }
+                ],
+                "status": "Released",
+                "tagline": "Yepyeni bir gün başlıyor.",
+                "title": "Örümcek-Adam: Yepyeni Bir Gün",
+                "video": false,
+                "vote_average": 7.9,
+                "vote_count": 1598
+            },
+            {
+                "adult": false,
+                "backdrop_path": "/RMXG8myu1aGlNUsRjtxzmpdMK0.jpg",
+                "belongs_to_collection": null,
+                "budget": 250000000,
+                "genres": [
+                    {
+                        "id": 12,
+                        "name": "Macera"
+                    },
+                    {
+                        "id": 28,
+                        "name": "Aksiyon"
+                    },
+                    {
+                        "id": 14,
+                        "name": "Fantastik"
+                    }
+                ],
+                "homepage": "",
+                "id": 1368337,
+                "imdb_id": "tt33764258",
+                "origin_country": [
+                    "GB",
+                    "US"
+                ],
+                "original_language": "en",
+                "original_title": "The Odyssey",
+                "overview": "İthaka'nın efsanevi kralı Odysseus, Truva Savaşı'nın ardından evine dönmek üzere uzun ve tehlikeli bir yolculuğa çıkar. Yolculuğu boyunca tanrıların keyfi istekleriyle, mitolojik canavarlarla ve insanlığını kırılma noktasına kadar zorlayan çetin sınavlarla yüzleşmek zorunda kalır.",
+                "popularity": 862.2605,
+                "poster_path": "/edC4JzDHJUoQddhbHlBNSU3RHPR.jpg",
+                "production_companies": [
+                    {
+                        "id": 33,
+                        "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+                        "name": "Universal Pictures",
+                        "origin_country": "US"
+                    },
+                    {
+                        "id": 9996,
+                        "logo_path": "/3tvBqYsBhxWeHlu62SIJ1el93O7.png",
+                        "name": "Syncopy",
+                        "origin_country": "GB"
+                    }
+                ],
+                "production_countries": [
+                    {
+                        "iso_3166_1": "GB",
+                        "name": "United Kingdom"
+                    },
+                    {
+                        "iso_3166_1": "US",
+                        "name": "United States of America"
+                    }
+                ],
+                "release_date": "2026-07-15",
+                "revenue": 1104804890,
+                "runtime": 173,
+                "softcore": false,
+                "spoken_languages": [
+                    {
+                        "english_name": "English",
+                        "iso_639_1": "en",
+                        "name": "English"
+                    }
+                ],
+                "status": "Released",
+                "tagline": "Tanrılara meydan oku.",
+                "title": "Odyssey",
+                "video": false,
+                "vote_average": 8.0,
+                "vote_count": 2668
+            },
+            {
+                "adult": false,
+                "backdrop_path": "/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg",
+                "belongs_to_collection": {
+                    "id": 544669,
+                    "name": "Minions Collection",
+                    "poster_path": "/9Ul4YrDQAKfkOf8TpV2RrjeLmaI.jpg",
+                    "backdrop_path": "/62Qe28oi9PaK3P2ljDYUDTGAyST.jpg"
+                },
+                "budget": 85000000,
+                "genres": [
+                    {
+                        "id": 12,
+                        "name": "Macera"
+                    },
+                    {
+                        "id": 16,
+                        "name": "Animasyon"
+                    },
+                    {
+                        "id": 35,
+                        "name": "Komedi"
+                    },
+                    {
+                        "id": 10751,
+                        "name": "Aile"
+                    },
+                    {
+                        "id": 14,
+                        "name": "Fantastik"
+                    }
+                ],
+                "homepage": "",
+                "id": 1315772,
+                "imdb_id": "tt32890033",
+                "origin_country": [
+                    "US"
+                ],
+                "original_language": "en",
+                "original_title": "Minions & Monsters",
+                "overview": "Bu film, minyonların Hollywood'u nasıl fethettiği, film yıldızı olup her şeylerini kaybettikleri, dünyaya canavar saldıktan sonra yarattıkları kaostan dünyayı kurtarmak için nasıl bir araya geldiklerinin çılgın, saçma ve tamamen gerçek hikayesidir.",
+                "popularity": 344.0984,
+                "poster_path": "/hNXw1I4GmLCbSdbnduoR7SVY8Jv.jpg",
+                "production_companies": [
+                    {
+                        "id": 33,
+                        "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+                        "name": "Universal Pictures",
+                        "origin_country": "US"
+                    },
+                    {
+                        "id": 6704,
+                        "logo_path": "/fOG2oY4m1YuYTQh4bMqqZkmgOAI.png",
+                        "name": "Illumination",
+                        "origin_country": "US"
+                    }
+                ],
+                "production_countries": [
+                    {
+                        "iso_3166_1": "US",
+                        "name": "United States of America"
+                    }
+                ],
+                "release_date": "2026-06-24",
+                "revenue": 451746275,
+                "runtime": 90,
+                "softcore": false,
+                "spoken_languages": [
+                    {
+                        "english_name": "English",
+                        "iso_639_1": "en",
+                        "name": "English"
+                    },
+                    {
+                        "english_name": "Spanish",
+                        "iso_639_1": "es",
+                        "name": "Español"
+                    }
+                ],
+                "status": "Released",
+                "tagline": "Hollywood'un canavar gibi bir sorunu var!",
+                "title": "Minyonlar ve Canavarlar",
+                "video": false,
+                "vote_average": 7.127,
+                "vote_count": 448
+            }
+        ]
+    }
+]
