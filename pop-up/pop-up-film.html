@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="tr">
+    <head>
+       <meta charset="UTF-8">
+       <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <link rel="stylesheet" href="pop-up-film.css">
+    </head>
+ <body>
+        <section class="hero">
+            <div class="hero-poster">
+                <a href="#"
+                    ><img src="../pop-up-images/1001031 2.png" alt="Hero Poster"
+                /></a>
+                <div class="hero-fade"></div>
+            </div>
+
+            <div class="hero-content">
+                <h2 class="hero-title">Avenger End Game</h2>
+
+                <p class="hero-meta">
+                    <span>2019</span>
+                    <span class="dot">•</span>
+                    <span>PG-13</span>
+                    <span class="dot">•</span>
+                    <span>3h 1m</span>
+                </p>
+
+                <div class="hero-genres">
+                    <span class="genre-tag genre-action">Action</span>
+                    <span class="genre-tag genre-adventure">Adventure</span>
+                    <span class="genre-tag genre-drama">Drama</span>
+                </div>
+
+                <p class="hero-description">
+                    After the devastating events of Avengers: Infinity War (2018), the
+                    universe is in ruins. With the help of remaining allies, the Avengers
+                    assemble once more in order to reverse Thanos' actions and restore
+                    balance to the universe.
+                </p>
+
+                <div class="hero-row-bottom">
+                    <p class="hero-rating">
+                        <span class="rating-value">8.4</span>
+                        <span class="rating-label">IMDb</span>
+                    </p>
+
+                    <div class="hero-actions">
+                        <button class="icon-btn">
+                            <span class="icon">＋</span>
+                            <span>Watch Later</span>
+                        </button>
+                        <button class="icon-btn">
+                            <span class="icon">🔗</span>
+                            <span>Share</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-play-controls">
+                <button class="play-btn">▶</button>
+            </div>
+        </section>
+
+        <section class="cast-section">
+            <h3 class="cast-title">CAST</h3>
+
+            <div class="cast-list row">
+                <div class="cast-member">
+                    <img src="../pop-up-images/image 1.png" alt="Robert Downey Jr.">
+                    <p class="cast-name">Robert Downey Jr.</p>
+                    <p class="cast-role">Tony Stark</p>
+                </div>
+
+                <div class="cast-member">
+                    <img src="../pop-up-images/image 2.png" alt="Chris Evans">
+                    <p class="cast-name">Chris Evans</p>
+                    <p class="cast-role">Steve Rogers</p>
+                </div>
+
+                <div class="cast-member">
+                    <img src="../pop-up-images/image 3.png" alt="Scarlett Johansson">
+                    <p class="cast-name">Scarlett Johansson</p>
+                    <p class="cast-role">Natasha Romanoff</p>
+                </div>
+
+                <div class="cast-member">
+                    <img src="../pop-up-images/image 4.png" alt="Chris Hemsworth">
+                    <p class="cast-name">Chris Hemsworth</p>
+                    <p class="cast-role">Thor</p>
+                </div>
+
+                <div class="cast-member">
+                    <img src="../pop-up-images/image 5.png" alt="Mark Ruffalo">
+                    <p class="cast-name">Mark Ruffalo</p>
+                    <p class="cast-role">Bruce Banner</p>
+                </div>
+
+                <div class="cast-member">
+                    <img src="../pop-up-images/image 6.png" alt="Jeremy Renner">
+                    <p class="cast-name">Jeremy Renner</p>
+                    <p class="cast-role">Clint Barton</p>
+                </div>
+            </div>
+
+            <div class="cast-toggle">﹀</div>
+        </section>
+
+<script>
+
+  // ---- Yatay kaydırılabilen satırlar (cast-list dahil) ----
+  const rows = document.querySelectorAll('.row');
+
+  rows.forEach(row => {
+    let isDown = false;
+    let startX;
+    let scrollLeft;
+
+    // ---- MOUSE (masaüstü) ----
+    row.addEventListener('mousedown', e => {
+      isDown = true;
+      row.classList.add('active');
+      startX = e.pageX - row.offsetLeft;
+      scrollLeft = row.scrollLeft;
+    });
+
+    row.addEventListener('mouseleave', () => {
+      isDown = false;
+      row.classList.remove('active');
+    });
+
+    row.addEventListener('mouseup', () => {
+      isDown = false;
+      row.classList.remove('active');
+    });
+
+    row.addEventListener('mousemove', e => {
+      if (!isDown) return;
+      e.preventDefault();
+      const x = e.pageX - row.offsetLeft;
+      const walk = (x - startX) * 1.5;
+      row.scrollLeft = scrollLeft - walk;
+    });
+
+    // ---- TOUCH (mobil) ----
+    row.addEventListener('touchstart', e => {
+      isDown = true;
+      row.classList.add('active');
+      startX = e.touches[0].pageX - row.offsetLeft;
+      scrollLeft = row.scrollLeft;
+    }, { passive: true });
+
+    row.addEventListener('touchend', () => {
+      isDown = false;
+      row.classList.remove('active');
+    });
+
+    row.addEventListener('touchmove', e => {
+      if (!isDown) return;
+      const x = e.touches[0].pageX - row.offsetLeft;
+      const walk = (x - startX) * 1.5;
+      row.scrollLeft = scrollLeft - walk;
+    }, { passive: true });
+
+  });
+
+  const heroImg = document.querySelector('.hero-poster img');
+
+window.addEventListener('scroll', () => {
+  const progress = Math.min(window.scrollY / 400, 1);
+  heroImg.style.filter = `brightness(${1 - progress * 0.6})`;
+});
+</script>
+    </body>
+</html>

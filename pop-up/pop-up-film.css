@@ -1,0 +1,338 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0b0b0f;
+  color: #ffffff;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 14px 28px;
+  background: #0b0b0f;
+}
+
+.nav-logo {
+  font-size: 20px;
+  font-weight: 800;
+  background: linear-gradient(90deg, #4ee0d3, #7cf29a);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-decoration: none;
+  margin-right: auto;
+}
+
+.nav-links {
+  display: flex;
+  gap: 22px;
+}
+
+.nav-links a {
+  color: #d4d4dc;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.nav-links a.active {
+  color: #ff2e5b;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.nav-search {
+  font-size: 15px;
+  color: #d4d4dc;
+}
+
+.nav-avatar {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #ff8a3d, #ff2e5b);
+  display: inline-block;
+}
+
+/* ===== HERO ===== */
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 420px;
+  overflow: hidden;
+}
+
+.hero-poster {
+  position: relative;
+  width: 100%;
+  height: auto;
+}
+
+.hero-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: filter 0.2s ease;
+}
+
+/* poster'dan koyu arka plana yumuşak geçiş — ARADA MAVİ ÇİZGİ YOK,
+   sadece tek bir dikey gradient ile görsel doğal şekilde koyulaşıyor */
+.hero-fade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(11, 11, 15, 0) 40%,
+    rgba(11, 11, 15, 0.55) 70%,
+    #0b0b0f 100%
+  );
+  pointer-events: none;
+}
+
+/* ===== Hero content (title / meta / genres / description) ===== */
+.hero-content {
+  position: relative;
+  padding: 14px 20px 18px;
+  margin-top: -60px; /* başlığı gradient'in üstüne, poster'ın alt kenarına bindir */
+  z-index: 2;
+}
+
+.hero-title {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+  margin-bottom: 6px;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+.hero-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #c9c9d1;
+  margin-bottom: 8px;
+}
+
+.hero-meta .dot {
+  color: #6b6b76;
+}
+
+.hero-genres {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.genre-tag {
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 600;
+  border: 1px solid;
+  background: rgba(255, 255, 255, 0.03);
+  cursor: grab;
+}
+
+.genre-action {
+  color: #ff5c72;
+  border-color: #ff5c72;
+}
+
+.genre-action:hover {
+  background: #ffffff;
+  color: #0b0b0f;
+}
+
+.genre-adventure {
+  color: #ff5c72;
+  border-color: #ff5c72;
+}
+.genre-adventure:hover {
+  background: #ffffff;
+  color: #0b0b0f;
+}
+
+.genre-drama {
+  color: #ff5c72;
+  border-color: #ff5c72;
+}
+
+.genre-drama:hover {
+  background: #ffffff;
+  color: #0b0b0f;
+}
+.hero-description {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #5A5A5A;
+  margin-bottom: 16px;
+  max-width: 78%;
+}
+
+.hero-row-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.hero-rating {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.rating-value {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.rating-label {
+  font-size: 11px;
+  color: #a9a9b3;
+}
+
+/* ===== Watch Later / Share buttons ===== */
+.hero-actions {
+  display: flex;
+  gap: 20px;
+}
+
+.icon-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  border: none;
+  color: #cfcfd6;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.icon-btn .icon {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #f4f2ee;
+  color: #0b0b0f;
+  font-size: 14px;
+}
+
+.icon-btn:hover .icon {
+  background: #ffffff;
+}
+
+/* ===== Play button (poster'ın sağ altında, gradient üstünde) ===== */
+.hero-play-controls {
+  position: absolute;
+  right: 20px;
+  bottom: 132px; /* hero-content başlamadan hemen önce, poster/gradient bölgesinde */
+  z-index: 3;
+}
+
+.play-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background: #e6144a;
+  color: #ffffff;
+  font-size: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(230, 20, 74, 0.45);
+}
+
+.play-btn:hover {
+  background: #ff1f57;
+}
+
+/* ===== CAST ===== */
+.cast-section {
+  background: #141419;
+  padding: 18px 20px 20px;
+}
+
+.cast-title {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #d4d4dc;
+  margin-bottom: 12px;
+}
+
+.cast-list {
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  cursor: grab;
+  padding-bottom: 4px;
+}
+
+.cast-list.active,
+.row.active {
+  cursor: grabbing;
+}
+
+.cast-list::-webkit-scrollbar {
+  display: none;
+}
+
+.cast-member {
+  flex: 0 0 auto;
+  width: 64px;
+  text-align: center;
+}
+
+.cast-member img {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 6px;
+  border: 2px solid rgba(255, 255, 255, 0.08);
+}
+
+.cast-name {
+  font-size: 10px;
+  font-weight: 600;
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cast-role {
+  font-size: 9px;
+  color: #8a8a94;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cast-toggle {
+  text-align: center;
+  color: #ff2e5b;
+  font-size: 13px;
+  padding-top: 12px;
+}

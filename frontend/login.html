@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chillax - Giriş</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html, body { width: 100%; height: 100%; background-color: #1a1a1d; font-family: 'Montserrat', sans-serif; }
+        body { display: flex; align-items: center; justify-content: center; }
+        .login-wrapper { width: 100%; max-width: 380px; padding: 40px 32px; background: #141417; border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; box-shadow: 0 20px 60px rgba(0,0,0,0.5); }
+        .login-logo { display: block; height: 34px; margin: 0 auto 30px; }
+        .login-title { color: #ffffff; font-size: 20px; font-weight: 700; text-align: center; margin-bottom: 24px; }
+        .form-group { margin-bottom: 16px; }
+        .form-group input { width: 100%; padding: 12px 16px; background: #1a1a1d; border: 1px solid rgba(255,255,255,0.15); border-radius: 8px; color: #ffffff; font-family: 'Montserrat', sans-serif; font-size: 14px; outline: none; transition: border-color 0.2s ease; }
+        .form-group input:focus { border-color: #c3073f; }
+        .login-btn { width: 100%; padding: 12px; margin-top: 8px; background: #c3073f; border: none; border-radius: 8px; color: #ffffff; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 14px; cursor: pointer; transition: background 0.2s ease; }
+        .login-btn:hover { background: #e6144a; }
+        .login-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+        .login-error { display: none; margin-top: 14px; padding: 10px 14px; background: rgba(195,7,63,0.15); border: 1px solid #c3073f; border-radius: 8px; color: #ff5c72; font-size: 12px; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <div class="login-wrapper">
+        <img src="../images/Chillax.png" alt="Chillax Logo" class="login-logo">
+        <h1 class="login-title">Hesabınıza Giriş Yapın</h1>
+
+        <form id="loginForm">
+            <div class="form-group">
+                <input type="text" id="username" placeholder="Kullanıcı adı" autocomplete="username" required>
+            </div>
+            <div class="form-group">
+                <input type="password" id="password" placeholder="Şifre" autocomplete="current-password" required>
+            </div>
+            <button type="submit" class="login-btn" id="loginBtn">Giriş Yap</button>
+            <p class="login-error" id="loginError"></p>
+        </form>
+    </div>
+
+    <script>
+        const API_BASE_URL = "https://localhost:7130/api";
+
+        const loginForm = document.getElementById("loginForm");
+        const loginBtn = document.getElementById("loginBtn");
+        const loginError = document.getElementById("loginError");
+
+        loginForm.addEventListener("submit", async (e) => {
+            e.preventDefault();
+
+            const username = document.getElementById("username").value.trim();
+            const password = document.getElementById("password").value;
+
+            loginError.style.display = "none";
+            loginBtn.disabled = true;
+            loginBtn.textContent = "Giriş yapılıyor...";
+
+            try {
+                const response = await fetch(`${API_BASE_URL}/auth/login`, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ username, password })
+                });
+
+                if (!response.ok) {
+                    throw new Error("Kullanıcı adı veya şifre hatalı");
+                }
+
+                const data = await response.json();
+
+                localStorage.setItem("chillax_token", data.token);
+                localStorage.setItem("chillax_token_expires", data.expiresAt);
+
+                window.location.href = "index.html";
+
+            } catch (error) {
+                loginError.textContent = error.message;
+                loginError.style.display = "block";
+                loginBtn.disabled = false;
+                loginBtn.textContent = "Giriş Yap";
+            }
+        });
+    </script>
+
+</body>
+</html>

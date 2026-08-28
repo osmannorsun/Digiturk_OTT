@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chillax</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../pop-up/pop-up-dizi.css">
+    <link rel="stylesheet" href="style.mobile.css" media="(max-width:768px)">
+    <link rel="stylesheet" href="../pop-up/pop-up-dizi.mobile.css" media="(max-width:768px)">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;900&family=Lobster&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+    <a href="#">
+        <img src="../images/Chillax.png" alt="Chillax Logo">
+    </a>
+
+    <nav class="nav-links">
+        <a href="#" class="active" id="navHome" data-i18n="nav_home">Home</a>
+        <a href="#/movies" id="navMovies" data-i18n="nav_movies">Movies</a>
+        <a href="#" data-i18n="nav_kids">Kids</a>
+    </nav>
+
+    <div class="buttons">
+        <div class="search-box">
+            <button class="action-buttons" id="searchToggle" aria-label="Search">🔍</button>
+            <input type="text" id="searchInput" class="search-input" placeholder="Film ara..." data-i18n-placeholder="search_placeholder">
+        </div>
+        <div class="profile-container">
+    <button class="action-buttons" id="profileButton" aria-label="Profile">
+        👤
+    </button>
+
+    <div class="profile-menu" id="profileMenu">
+        <div class="profile-info">
+            <div class="profile-avatar">👤</div>
+            <div>
+                <strong>Osman Örsün</strong>
+                <span>osman@example.com</span>
+            </div>
+        </div>
+
+        <div class="profile-divider"></div>
+
+        <button class="profile-menu-item" id="accountButton">
+            👤 <span>Hesabım</span>
+        </button>
+
+        <button class="profile-menu-item">
+            ⚙ <span>Hesap Ayarları</span>
+        </button>
+
+        <div class="profile-divider"></div>
+
+        <button class="profile-menu-item logout" id="logoutButton">
+            🚪 <span>Çıkış Yap</span>
+        </button>
+    </div>
+</div>
+    </div>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="hero-poster">
+            <a href="#">
+                <img src="../images/img1 1.png" alt="Hero Poster">
+            </a>
+        </div>
+    </section>
+
+    <section class="movies-section">
+
+    <!-- CATEGORY -->
+    <section class="Category">
+        <h2 class="section-title Category" data-i18n="category_title">Category</h2>
+
+        <div class="Badges">
+            <button class="badge" data-cat="Action" data-i18n="cat_Action">Action</button>
+            <button class="badge" data-cat="Sifi" data-i18n="cat_Sifi">Sifi</button>
+            <button class="badge" data-cat="Suspense" data-i18n="cat_Suspense">Suspense</button>
+            <button class="badge" data-cat="Romantic" data-i18n="cat_Romantic">Romantic</button>
+            <button class="badge" data-cat="Comedy" data-i18n="cat_Comedy">Comedy</button>
+            <button class="badge" data-cat="Fantasy" data-i18n="cat_Fantasy">Fantasy</button>
+            <button class="badge" data-cat="Horror" data-i18n="cat_Horror">Horror</button>
+            <button class="badge" data-cat="Adventure" data-i18n="cat_Adventure">Adventure</button>
+            <button class="badge" data-cat="Thriller" data-i18n="cat_Thriller">Thriller</button>
+        </div>
+    </section>
+
+    <!-- SEARCH RESULTS -->
+    <section class="search-results-section" id="searchResultsSection" hidden>
+        <div class="section-header search-results-header">
+            <h2 class="section-title-like" id="searchResultsTitle">Arama Sonuçları</h2>
+            <button class="search-close-btn" id="searchCloseBtn">✕ Aramayı Kapat</button>
+        </div>
+        <div class="row" id="searchResultsRow"></div>
+        <p class="search-results-empty" id="searchResultsEmpty" hidden>
+            Sonuç bulunamadı. Farklı bir kelime dene.
+        </p>
+    </section>
+
+    <!-- KATEGORİ SCROLL ALANI -->
+    <div class="category-viewport" id="categoryViewport">
+
+        <!-- ACTION -->
+        <div class="category-block" data-category="Action">
+            <div class="section-header">
+                <h2 class="section-title Action" data-i18n="cat_Action">Action</h2>
+            </div>
+            <div class="row" id="actionMovies"></div>
+        </div>
+
+        <!-- SIFI -->
+        <div class="category-block" data-category="Sifi">
+            <div class="section-header">
+                <h2 class="section-title Sifi" data-i18n="cat_Sifi">Sifi</h2>
+            </div>
+            <div class="row" id="sifiMovies"></div>
+        </div>
+
+        <!-- SUSPENSE -->
+        <div class="category-block" data-category="Suspense">
+            <div class="section-header">
+                <h2 class="section-title Suspense" data-i18n="cat_Suspense">Suspense</h2>
+            </div>
+            <div class="row" id="suspenseMovies"></div>
+        </div>
+
+        <!-- ROMANTIC -->
+        <div class="category-block" data-category="Romantic">
+            <div class="section-header">
+                <h2 class="section-title Romantic" data-i18n="cat_Romantic">Romantic</h2>
+            </div>
+            <div class="row" id="romanticMovies"></div>
+        </div>
+
+        <!-- COMEDY -->
+        <div class="category-block" data-category="Comedy">
+            <div class="section-header">
+                <h2 class="section-title Comedy" data-i18n="cat_Comedy">Comedy</h2>
+            </div>
+            <div class="row" id="comedyMovies"></div>
+        </div>
+
+        <!-- FANTASY -->
+        <div class="category-block" data-category="Fantasy">
+            <div class="section-header">
+                <h2 class="section-title Fantasy" data-i18n="cat_Fantasy">Fantasy</h2>
+            </div>
+            <div class="row" id="fantasyMovies"></div>
+        </div>
+
+        <!-- HORROR -->
+        <div class="category-block" data-category="Horror">
+            <div class="section-header">
+                <h2 class="section-title Horror" data-i18n="cat_Horror">Horror</h2>
+            </div>
+            <div class="row" id="horrorMovies"></div>
+        </div>
+
+        <!-- ADVENTURE -->
+        <div class="category-block" data-category="Adventure">
+            <div class="section-header">
+                <h2 class="section-title Adventure" data-i18n="cat_Adventure">Adventure</h2>
+            </div>
+            <div class="row" id="adventureMovies"></div>
+        </div>
+
+        <!-- THRILLER -->
+        <div class="category-block" data-category="Thriller">
+            <div class="section-header">
+                <h2 class="section-title Thriller" data-i18n="cat_Thriller">Thriller</h2>
+            </div>
+            <div class="row" id="thrillerMovies"></div>
+        </div>
+
+    </div>
+
+    <!-- TÜM FİLMLER / VIEW ALL SAYFASI -->
+    <!-- "Movies" linkine veya bir kategorideki "View All" kartına tıklanınca burası doldurulup gösterilir -->
+    <section class="full-list-section" id="fullListSection" hidden>
+        <div class="section-header full-list-header">
+            <button class="back-btn" id="fullListBackBtn">
+                ← <span data-i18n="back_home">Ana Sayfa</span>
+            </button>
+            <h2 class="section-title-like" id="fullListTitle">Movies</h2>
+        </div>
+        <div class="full-grid" id="fullListGrid"></div>
+        <p class="search-results-empty" id="fullListEmpty" hidden></p>
+    </section>
+
+</section>
+</main>
+
+<!-- ==================== FILM POPUP ==================== -->
+
+<div class="film-popup" id="filmPopup">
+
+    <div class="film-popup-overlay" onclick="closeFilmPopup()"></div>
+
+    <div class="film-popup-content">
+
+        <button class="popup-close" onclick="closeFilmPopup()">×</button>
+
+        <section class="fp-hero">
+
+            <div class="fp-hero-poster">
+                <img id="popupPoster" src="../pop-up-images/1001031 2.png" alt="Film Poster">
+                <div class="fp-hero-fade"></div>
+            </div>
+
+            <div class="fp-hero-content">
+
+                <h2 class="fp-hero-title" id="popupTitle">Avenger End Game</h2>
+
+                <p class="fp-hero-meta">
+                    <span id="popupYear">2019</span>
+                    <span>•</span>
+                    <span>PG-13</span>
+                    <span>•</span>
+                    <span>3h 1m</span>
+                </p>
+
+                <div class="fp-hero-genres" id="popupGenres">
+
+                </div>
+
+
+                <p class="fp-hero-description" id="popupDescription">
+                    After the devastating events of Avengers: Infinity War (2018),
+                    the universe is in ruins. With the help of remaining allies,
+                    the Avengers assemble once more in order to reverse Thanos'
+                    actions and restore balance to the universe.
+                </p>
+
+                <div class="fp-hero-row-bottom">
+
+                    <div class="fp-hero-rating">
+                        <span class="fp-rating-value" id="popupRating">8.4</span>
+                        <span class="fp-rating-label">IMDb</span>
+                    </div>
+
+                    <div class="fp-hero-actions">
+                        <button class="fp-icon-btn">
+                            <span class="fp-icon">＋</span>
+                            <span data-i18n="watch_later">Watch Later</span>
+                        </button>
+
+                        <button class="fp-icon-btn">
+                            <span class="fp-icon">🔗</span>
+                            <span data-i18n="share">Share</span>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="fp-hero-play-controls">
+                <button class="fp-play-btn">▶</button>
+            </div>
+
+        </section>
+
+        <!-- CAST -->
+        <section class="fp-cast-section" id="fpCastSection">
+
+            <h3 class="fp-cast-title">
+                <span data-i18n="cast">CAST</span>
+                <span class="fp-cast-toggle" id="fpCastToggle">﹀</span>
+            </h3>
+
+            <div class="fp-cast-list" id="fpCastList">
+
+                <div class="fp-cast-member">
+                    <img src="../pop-up-images/image 1.png">
+                    <p>Robert Downey Jr.</p>
+                    <small>Tony Stark</small>
+                </div>
+
+                <div class="fp-cast-member">
+                    <img src="../pop-up-images/image 2.png">
+                    <p>Chris Evans</p>
+                    <small>Steve Rogers</small>
+                </div>
+
+                <div class="fp-cast-member">
+                    <img src="../pop-up-images/image 3.png">
+                    <p>Scarlett Johansson</p>
+                    <small>Natasha Romanoff</small>
+                </div>
+
+                <div class="fp-cast-member">
+                    <img src="../pop-up-images/image 4.png">
+                    <p>Chris Hemsworth</p>
+                    <small>Thor</small>
+                </div>
+
+                <div class="fp-cast-member">
+                    <img src="../pop-up-images/image 5.png">
+                    <p>Mark Ruffalo</p>
+                    <small>Bruce Banner</small>
+                </div>
+
+                <div class="fp-cast-member">
+                    <img src="../pop-up-images/image 6.png">
+                    <p>Jeremy Renner</p>
+                    <small>Clint Barton</small>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- YOU MAY ALSO LIKE -->
+        <!-- Bu satır statik değil: openPopup() içinde, açılan filmle aynı
+             genre_id'lerden en az birini paylaşan filmler JS ile buraya basılır. -->
+
+        <section class="popup-also">
+
+            <div class="section-header">
+                <h2 class="section-title-like" data-i18n="also_like">You May Also Like</h2>
+            </div>
+
+            <div class="row" id="popupAlsoLikeRow"></div>
+
+        </section>
+
+    </div>
+</div>
+
+<!-- ==================== SERIES POPUP ==================== -->
+
+<div class="film-popup" id="seriesPopup">
+
+    <div class="film-popup-overlay" onclick="closeSeriesPopup()"></div>
+
+    <div class="film-popup-content">
+
+        <button class="popup-close" onclick="closeSeriesPopup()">×</button>
+
+        <section class="popup-hero">
+
+            <div class="popup-poster">
+                <img src="../pop-up-images/1001031 2.png" alt="Dizi Poster">
+                <div class="popup-fade"></div>
+            </div>
+
+            <div class="popup-content">
+
+                <h2 class="popup-title">Avenger End Game</h2>
+
+                <p class="popup-meta">
+                    <span>2019</span>
+                    <span>•</span>
+                    <span>PG-13</span>
+                    <span>•</span>
+                    <span>3h 1m</span>
+                </p>
+
+                <div class="popup-genres">
+                    <span>Action</span>
+                    <span>Adventure</span>
+                    <span>Drama</span>
+                </div>
+
+                <p class="popup-description">
+                    After the devastating events of Avengers: Infinity War (2018),
+                    the universe is in ruins. With the help of remaining allies,
+                    the Avengers assemble once more in order to reverse Thanos'
+                    actions and restore balance to the universe.
+                </p>
+
+                <div class="popup-bottom">
+
+                    <div class="popup-rating">
+                        <strong>8.4</strong>
+                        <span>IMDb</span>
+                    </div>
+
+                    <div class="sezon-header">
+                        <select id="popupSeasonSelect">
+                            <option value="Sezon 1">Sezon 1</option>
+                            <option value="Sezon 2">Sezon 2</option>
+                            <option value="Sezon 3">Sezon 3</option>
+                        </select>
+                    </div>
+
+                    <div class="popup-actions">
+                        <button><span>＋</span>Watch Later</button>
+                        <button><span>🔗</span>Share</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <button class="popup-play">▶</button>
+
+        </section>
+
+        <section class="popup-episodes">
+
+            <div class="row-episode" data-season="Sezon 1">
+                <article class="episode-card">
+                    <img src="../images/fan-img2.png" alt="Bölüm 1">
+                    <div class="episode-meta">
+                        <h4>1. The Other Side Of Justice | E1 <span class="ep-duration">• 40 mins</span></h4>
+                        <p>Fouad El-Sergany, a successful TV anchor known for exposing the truth...</p>
+                    </div>
+                </article>
+                <article class="episode-card">
+                    <img src="../images/fan-img3.png" alt="Bölüm 2">
+                    <div class="episode-meta">
+                        <h4>2. The Other Side Of Justice | E2 <span class="ep-duration">• 40 mins</span></h4>
+                        <p>Fouad El-Sergany continues his journey to uncover the truth...</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="row-episode" data-season="Sezon 2" style="display:none">
+                <article class="episode-card">
+                    <img src="../images/fan-img2 (1).png" alt="Bölüm 1">
+                    <div class="episode-meta">
+                        <h4>1. The Other Side Of Justice | E1 <span class="ep-duration">• 40 mins</span></h4>
+                        <p>Fouad El-Sergany returns as new events begin to unfold...</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="row-episode" data-season="Sezon 3" style="display:none">
+                <article class="episode-card">
+                    <img src="../images/fan-img2 (2).png" alt="Bölüm 1">
+                    <div class="episode-meta">
+                        <h4>1. The Other Side Of Justice | E1 <span class="ep-duration">• 40 mins</span></h4>
+                        <p>Fouad begins a new chapter as another mystery emerges...</p>
+                    </div>
+                </article>
+            </div>
+
+        </section>
+
+        <section class="popup-also">
+            <div class="section-header">
+                <h2 class="section-title-like" data-i18n="also_like">You May Also Like</h2>
+            </div>
+            <div class="row">
+                <article class="poster-card"><img src="../images/fan-img2.png" alt="Film 1"></article>
+                <article class="poster-card"><img src="../images/fan-img3.png" alt="Film 2"></article>
+                <article class="poster-card"><img src="../images/fan-img4.png" alt="Film 3"></article>
+            </div>
+        </section>
+
+    </div>
+</div>
+
+<!-- ==================== FOOTER ==================== -->
+
+<footer class="footer">
+
+    <div class="footer-grid">
+
+        <div class="footer-brand">
+            <a href="#">
+                <img src="../images/Chillax.png" alt="Chillax Logo">
+            </a>
+
+            <select class="lang-select" id="langSelect" aria-label="Select language">
+                <option value="en">🌐 ENGLISH</option>
+                <option value="tr">🌐 TÜRKÇE</option>
+            </select>
+        </div>
+
+        <div class="footer-column">
+            <h3 data-i18n="footer_connect">Connect Us</h3>
+            <ul>
+                <li><a href="#" data-i18n="footer_about">-About</a></li>
+                <li><a href="#" data-i18n="footer_contact">-Contact Us</a></li>
+                <li><a href="#" data-i18n="footer_help">-Help Center</a></li>
+                <li><a href="#" data-i18n="footer_career">-Career</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3 data-i18n="footer_manage">Manage</h3>
+            <ul>
+                <li><a href="#" data-i18n="footer_account">-Account</a></li>
+                <li><a href="#" data-i18n="footer_manage_account">-Manage Account</a></li>
+                <li><a href="#" data-i18n="footer_buy_gift">-Buy Gift Card</a></li>
+                <li><a href="#" data-i18n="footer_redeem_gift">-Redeem Gift Card</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3 data-i18n="footer_info">Information</h3>
+            <ul>
+                <li><a href="#" data-i18n="footer_privacy">-Privacy</a></li>
+                <li><a href="#" data-i18n="footer_terms">-Terms & Condition</a></li>
+                <li><a href="#" data-i18n="footer_cookies">-Cookies</a></li>
+                <li><a href="#" data-i18n="footer_faq">-FAQ</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <p class="footer-legal">
+        © 2026 Osman Örsün. Tüm hakları saklıdır.
+    </p>
+
+</footer>
+<script src="api.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
